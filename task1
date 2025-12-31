@@ -8,3 +8,4 @@ while (i * i) <= n:
 
 print("The largest square number is:")
 print(q)
+it looks like I learned how to use git today
