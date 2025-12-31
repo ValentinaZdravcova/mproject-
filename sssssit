@@ -1,0 +1,10 @@
+n = 15 
+q = 0
+i = 1
+
+while (i * i) <= n:
+    q = i * i
+    i = i + 1
+
+print("The largest square number is:")
+print(q)
